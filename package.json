@@ -1,0 +1,11 @@
+{
+  "name": "shmipc",
+  "version": "2.0.0",
+  "description": "Shared-memory IPC (mmap ring buffer) with zero-copy views",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "engines": { "node": ">=16" },
+  "os": ["linux", "darwin"],
+  "scripts": { "install": "node scripts/build.js" },
+  "files": ["index.js", "index.d.ts", "include", "src", "scripts"]
+}
