@@ -3,6 +3,8 @@
 Shared memory IPC for processes on one machine. C++17 core with Python, Node and C bindings.
 I wrote it so local tools can pass big buffers around without pushing them through a socket (´• ω •`)
 
+#macOS is not support now
+
 ## Install
 
     pip install ./shmipc
